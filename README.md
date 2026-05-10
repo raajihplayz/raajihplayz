@@ -1,150 +1,102 @@
 <div align="center">
 
-    <a href="https://github.com/raajihplayz">
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:3b82f6&height=220&section=header&text=Raajih%20Ahmed&fontColor=ffffff&fontSize=58&fontAlignY=38&desc=Frontend%20Developer%20%E2%80%A2%20AI%20Tinkerer%20%E2%80%A2%20Game%20Builder&descAlignY=60&descSize=18&animation=fadeIn" />
-    </a>
+    # Raajih Ahmed
 
-    <p>
-      <a href="https://github.com/raajihplayz"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=60A5FA&center=true&vCenter=true&width=720&lines=Building+sleek+web+apps+%26+browser+games;Crafting+UI+clones+with+pixel-level+detail;Exploring+AI%2C+automation+%26+algorithmic+thinking;Self-taught+%E2%80%A2+Always+shipping" alt="typing" /></a>
-    </p>
+    ### Full-Stack Developer · AI Builder · UI Engineer
 
-    <p>
-      <img src="https://komarev.com/ghpvc/?username=raajihplayz&label=Profile+Views&color=0e75b6&style=flat-square" />
-      <img src="https://img.shields.io/github/followers/raajihplayz?label=Followers&style=flat-square&color=3b82f6" />
-      <img src="https://img.shields.io/github/stars/raajihplayz?label=Stars&style=flat-square&color=f59e0b" />
-    </p>
+    Building modern, performant web experiences with a focus on clean code, thoughtful UX, and applied AI.
+
+    [![Portfolio](https://img.shields.io/badge/Portfolio-raajihplayz.github.io-0a0a0a?style=flat-square&logo=vercel&logoColor=white&labelColor=0a0a0a)](https://raajihplayz.github.io)
+    [![GitHub](https://img.shields.io/badge/GitHub-raajihplayz-0a0a0a?style=flat-square&logo=github&logoColor=white&labelColor=0a0a0a)](https://github.com/raajihplayz)
+    ![Profile Views](https://komarev.com/ghpvc/?username=raajihplayz&label=Profile%20Views&style=flat-square&color=0a0a0a&labelColor=0a0a0a)
 
     </div>
 
     ---
 
-    ## 🧠 About Me
+    ## About
 
-    ```ts
-    const raajih = {
-      role:        "Frontend Developer & AI Tinkerer",
-      location:    "Uganda 🇺🇬",
-      focus:       ["Modern Web Apps", "UI/UX", "Browser Games", "AI Tooling"],
-      stack:       ["JavaScript", "TypeScript", "HTML", "CSS", "React", "Node.js"],
-      currently:   "Leveling up full-stack + AI engineering",
-      philosophy:  "Ship fast. Polish hard. Repeat.",
-    };
-    ```
+    Self-taught engineer based in Uganda, focused on **modern frontend systems**, **applied AI tooling**, and **end-to-end product delivery**. I care about clean architecture, accessible UI, and production-quality code — whether it's a polished web app, an internal tool, or an experimental AI workflow.
 
-    - 🚀 Self-taught dev shipping clean, production-style web experiences
-    - 🎮 Love building **browser games** and **UI clones** (WhatsApp / Netflix / etc.)
-    - 🤖 Currently exploring **AI integrations**, automation & modern frontend
-    - 🎯 Goal: become a **full-stack + AI engineer** building real-world products
+    - Currently building modern web apps and AI-assisted developer tools
+    - Strong interest in design systems, performance, and UX engineering
+    - Open to **frontend / full-stack roles, internships, and freelance collaborations**
 
     ---
 
-    ## 🛠 Tech Stack
+    ## Tech Stack
+
+    **Languages**
+    &nbsp;&nbsp;
+    ![JavaScript](https://img.shields.io/badge/JavaScript-0a0a0a?style=flat-square&logo=javascript&logoColor=F7DF1E)
+    ![TypeScript](https://img.shields.io/badge/TypeScript-0a0a0a?style=flat-square&logo=typescript&logoColor=3178C6)
+    ![HTML5](https://img.shields.io/badge/HTML5-0a0a0a?style=flat-square&logo=html5&logoColor=E34F26)
+    ![CSS3](https://img.shields.io/badge/CSS3-0a0a0a?style=flat-square&logo=css3&logoColor=1572B6)
+    ![Python](https://img.shields.io/badge/Python-0a0a0a?style=flat-square&logo=python&logoColor=3776AB)
+
+    **Frameworks & Libraries**
+    &nbsp;&nbsp;
+    ![React](https://img.shields.io/badge/React-0a0a0a?style=flat-square&logo=react&logoColor=61DAFB)
+    ![Next.js](https://img.shields.io/badge/Next.js-0a0a0a?style=flat-square&logo=next.js&logoColor=ffffff)
+    ![Node.js](https://img.shields.io/badge/Node.js-0a0a0a?style=flat-square&logo=node.js&logoColor=339933)
+    ![Express](https://img.shields.io/badge/Express-0a0a0a?style=flat-square&logo=express&logoColor=ffffff)
+    ![TailwindCSS](https://img.shields.io/badge/Tailwind-0a0a0a?style=flat-square&logo=tailwindcss&logoColor=06B6D4)
+
+    **Tooling & Platforms**
+    &nbsp;&nbsp;
+    ![Git](https://img.shields.io/badge/Git-0a0a0a?style=flat-square&logo=git&logoColor=F05032)
+    ![GitHub](https://img.shields.io/badge/GitHub-0a0a0a?style=flat-square&logo=github&logoColor=ffffff)
+    ![Vite](https://img.shields.io/badge/Vite-0a0a0a?style=flat-square&logo=vite&logoColor=646CFF)
+    ![Vercel](https://img.shields.io/badge/Vercel-0a0a0a?style=flat-square&logo=vercel&logoColor=ffffff)
+    ![VS Code](https://img.shields.io/badge/VS%20Code-0a0a0a?style=flat-square&logo=visualstudiocode&logoColor=007ACC)
+    ![Figma](https://img.shields.io/badge/Figma-0a0a0a?style=flat-square&logo=figma&logoColor=F24E1E)
+
+    **Currently Learning**
+    &nbsp;&nbsp; AI / LLM integration · OpenAI APIs · Prompt engineering · System design
+
+    ---
+
+    ## GitHub Stats
 
     <div align="center">
 
-    ![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-    ![TypeScript](https://img.shields.io/badge/TypeScript-000000?style=for-the-badge&logo=typescript&logoColor=3178C6)
-    ![HTML5](https://img.shields.io/badge/HTML5-000000?style=for-the-badge&logo=html5&logoColor=E34F26)
-    ![CSS3](https://img.shields.io/badge/CSS3-000000?style=for-the-badge&logo=css3&logoColor=1572B6)
-    ![React](https://img.shields.io/badge/React-000000?style=for-the-badge&logo=react&logoColor=61DAFB)
-    ![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=node.js&logoColor=339933)
-    ![TailwindCSS](https://img.shields.io/badge/Tailwind-000000?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
-    ![Vite](https://img.shields.io/badge/Vite-000000?style=for-the-badge&logo=vite&logoColor=646CFF)
-    ![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=F05032)
-    ![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=ffffff)
-    ![VS Code](https://img.shields.io/badge/VS%20Code-000000?style=for-the-badge&logo=visual-studio-code&logoColor=007ACC)
-    ![Figma](https://img.shields.io/badge/Figma-000000?style=for-the-badge&logo=figma&logoColor=F24E1E)
+    <img height="165" src="https://github-readme-stats.vercel.app/api?username=raajihplayz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=ffffff&icon_color=ffffff&text_color=a3a3a3&bg_color=0a0a0a" />
+    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raajihplayz&layout=compact&hide_border=true&title_color=ffffff&text_color=a3a3a3&bg_color=0a0a0a&langs_count=8" />
+
+    <br/>
+
+    <img src="https://github-readme-streak-stats.herokuapp.com/?user=raajihplayz&hide_border=true&background=0a0a0a&stroke=262626&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=a3a3a3&currStreakNum=ffffff&sideNums=ffffff&dates=a3a3a3" />
+
+    <br/><br/>
+
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=raajihplayz&theme=github-compact&bg_color=0a0a0a&color=ffffff&line=ffffff&point=ffffff&area=true&area_color=262626&hide_border=true" />
 
     </div>
 
     ---
 
-    ## 📊 GitHub Analytics
+    ## Featured Projects
 
-    <div align="center">
+    ### [Developer Portfolio](https://raajihplayz.github.io)
+    Modern dark-mode portfolio site with animated hero, scroll-reveal sections, and four interactive in-page mini-apps (Notes, Tasks, Chat, Music). Built with vanilla HTML/CSS/JS — zero dependencies, fully responsive.
+    <br/>`HTML` · `CSS` · `JavaScript` · `GitHub Pages`
 
-    <img height="170" src="https://github-readme-stats.vercel.app/api?username=raajihplayz&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&title_color=60a5fa&icon_color=3b82f6&text_color=cbd5e1&bg_color=0f172a" />
-    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=raajihplayz&layout=compact&hide_border=true&title_color=60a5fa&text_color=cbd5e1&bg_color=0f172a" />
+    ### App Hub Pro
+    Single-page mini-app suite combining a task manager, chat UI, and music player in a unified glassmorphism dashboard. Demonstrates state management and component composition in pure JavaScript.
+    <br/>`JavaScript` · `SPA` · `UI/UX`
 
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=raajihplayz&hide_border=true&background=0f172a&stroke=1e3a8a&ring=3b82f6&fire=f59e0b&currStreakLabel=60a5fa&sideLabels=cbd5e1&currStreakNum=ffffff&sideNums=ffffff&dates=94a3b8" />
+    ### Notes App
+    Persistent notes web app powered by `localStorage` with a clean, accessible dark UI. Focused on simple, fast interactions and zero-config persistence.
+    <br/>`JavaScript` · `localStorage`
 
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=raajihplayz&theme=react-dark&bg_color=0f172a&color=60a5fa&line=3b82f6&point=f59e0b&hide_border=true" />
-
-    </div>
-
-    ---
-
-    ## 🏆 Trophies
-
-    <div align="center">
-
-    <img src="https://github-profile-trophy.vercel.app/?username=raajihplayz&theme=algolia&no-frame=true&no-bg=true&row=1&column=7&margin-w=10" />
-
-    </div>
+    > See all repositories → [github.com/raajihplayz?tab=repositories](https://github.com/raajihplayz?tab=repositories)
 
     ---
 
-    ## 🚀 Featured Projects
+    ## Contact
 
-    <table>
-    <tr>
-    <td width="50%" valign="top">
+    - Portfolio &nbsp;·&nbsp; [raajihplayz.github.io](https://raajihplayz.github.io)
+    - GitHub &nbsp;·&nbsp; [@raajihplayz](https://github.com/raajihplayz)
 
-    ### 🌐 [Portfolio Site](https://raajihplayz.github.io)
-    A modern, dark-mode developer portfolio built with vanilla HTML, CSS & JS — featuring an animated hero, interactive project showcase, and live mini-apps (Notes, Tasks, Chat, Music).
-
-    `HTML` `CSS` `JavaScript`
-
-    </td>
-    <td width="50%" valign="top">
-
-    ### 🧪 App Hub Pro
-    An all-in-one mini web-app suite combining a Task Manager, Chat UI, Music Player and Notes app — single-page, glassmorphism design, fully client-side.
-
-    `JavaScript` `UI/UX` `SPA`
-
-    </td>
-    </tr>
-    <tr>
-    <td width="50%" valign="top">
-
-    ### 📒 Notes App
-    A minimal, persistent notes web app powered by `localStorage` with a clean dark UI.
-
-    `JavaScript` `localStorage`
-
-    </td>
-    <td width="50%" valign="top">
-
-    ### 🧪 Code Lab
-    A small interactive JS playground experimenting with DOM events and dynamic styling.
-
-    `JavaScript` `DOM`
-
-    </td>
-    </tr>
-    </table>
-
-    ---
-
-    ## 🎯 Currently
-
-    - 🛠 Building a unified, modern portfolio at **[raajihplayz.github.io](https://raajihplayz.github.io)**
-    - 📚 Leveling up: **React, TypeScript, Node.js, AI APIs**
-    - 🤝 Open to: **collaborations, freelance frontend gigs, internships**
-
-    ---
-
-    ## 📫 Connect
-
-    <div align="center">
-
-    <a href="https://github.com/raajihplayz"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" /></a>
-    <a href="https://raajihplayz.github.io"><img src="https://img.shields.io/badge/Portfolio-3b82f6?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-
-    </div>
-
-    <div align="center">
-      <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3b82f6,50:1e3a8a,100:0f172a&height=120&section=footer" />
-    </div>
+    <sub>Open to opportunities — frontend, full-stack, AI-assisted development.</sub>
     
